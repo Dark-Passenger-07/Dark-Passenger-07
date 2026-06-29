@@ -134,35 +134,6 @@ I believe in building software that is:
 
 ---
 
-# 📈 Developer Mindset
-
-```text
-✔ Clean Code
-
-✔ Modern UI/UX
-
-✔ Scalable Architecture
-
-✔ Continuous Learning
-
-✔ Problem Solving
-
-✔ AI Integration
-
-✔ Performance Optimization
-
-✔ Open Source Learning
-```
-
----
-
-# 📊 Coding Philosophy
-
-> "Technology is not just about writing code.
-> It's about solving real-world problems through elegant engineering."
-
----
-
 # 🌍 Currently Exploring
 
 - Agentic AI
@@ -280,31 +251,6 @@ JavaScript
 
 ---
 
-## 🤖 AI Nexus
-
-### AI Tools Directory
-
-A curated platform for discovering AI tools across multiple categories.
-
-### Features
-
-- Smart Search
-- Category Filters
-- Tool Submission
-- Responsive UI
-- Modern Dashboard
-
-**Tech Stack**
-
-```text
-React.js
-Node.js
-MongoDB
-Tailwind CSS
-```
-
----
-
 # 🏆 Achievements
 
 🏅 Developed production-ready websites for real-world clients.
@@ -379,18 +325,6 @@ Tailwind CSS
 
 # 🎯 Goals
 
-### Short Term
-
-✅ Become a highly skilled Full Stack Developer
-
-✅ Build AI-powered products
-
-✅ Master React Ecosystem
-
-✅ Learn Cloud Deployment
-
----
-
 ### Long Term
 
 🚀 Build SaaS Products
@@ -412,19 +346,6 @@ Tailwind CSS
 I enjoy learning new technologies, experimenting with AI, building modern web applications, and continuously improving my skills as a developer.
 
 ---
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dark-Passenger-07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Passenger-07&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
 
 # 🔥 GitHub Streak
 
@@ -436,170 +357,6 @@ I enjoy learning new technologies, experimenting with AI, building modern web ap
 
 ---
 
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dark-Passenger-07&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Dark-Passenger-07&theme=algolia&no-frame=true&margin-w=10&margin-h=10"/>
-
-</p>
-
----
-
-# 💻 Coding Profiles
-
-<p align="center">
-
-<a href="https://github.com/Dark-Passenger-07">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/aravind-gabbi-932493379">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
-
-> **Coming Soon**
->
-> - LeetCode
-> - HackerRank
-> - CodeChef
-> - GeeksforGeeks
-
----
-
-# 🚀 My Development Workflow
-
-```text
-💡 Idea
-
-     ↓
-
-📝 Planning
-
-     ↓
-
-🎨 UI / UX Design
-
-     ↓
-
-⚛ Frontend Development
-
-     ↓
-
-⚙ Backend Development
-
-     ↓
-
-🗄 Database Design
-
-     ↓
-
-🧪 Testing
-
-     ↓
-
-🚀 Deployment
-
-     ↓
-
-📈 Continuous Improvements
-```
-
----
-
-# 🌟 My Development Principles
-
-✔ Write Clean Code
-
-✔ Build Responsive Interfaces
-
-✔ Focus on Performance
-
-✔ Keep Learning
-
-✔ Solve Real Problems
-
-✔ Build for Users
-
-✔ Never Stop Improving
-
----
-
-# 📅 2026 Roadmap
-
-## Quarter 1
-
-- ✅ Advanced React
-- ✅ TypeScript
-- ✅ Build Portfolio
-
----
-
-## Quarter 2
-
-- ✅ AI Projects
-- ✅ Full Stack Applications
-- ✅ Internship Experience
-
----
-
-## Quarter 3
-
-- 🚀 Open Source Contributions
-- 🚀 System Design
-- 🚀 Docker
-
----
-
-## Quarter 4
-
-- 🚀 Cloud Computing
-- 🚀 Kubernetes Basics
-- 🚀 AI Agents
-
----
-
-# 📈 Profile Views
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Dark-Passenger-07&label=Profile%20Views&color=0e75b6&style=flat"/>
-
-</p>
-
----
-
-# 💬 Favorite Quote
-
-<p align="center">
-
-<i>
-
-"First, solve the problem.
-
-Then, write the code."
-
-</i>
-
-<br>
-
-<b>— John Johnson</b>
-
-</p>
-
----
 
 # 🤝 Let's Connect
 
