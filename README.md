@@ -37,7 +37,7 @@ Hi 👋, I'm G Aravind
 
 <img align="right" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
 
-I am **G Aravind**, a **Final Year Computer Science & Engineering student** passionate about creating scalable web applications and AI-powered software.
+I am **G Aravind**, a **First Year Computer Science & Engineering student** passionate about creating scalable web applications and AI-powered software.
 
 I enjoy transforming ideas into polished digital products through modern frontend engineering, backend development, and intelligent automation.
 
